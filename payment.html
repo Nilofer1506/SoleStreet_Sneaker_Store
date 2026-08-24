@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment — SoleStreet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">SOUL<span>STREET</span></a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Sneakers</a>
+    <a class="active" href="cart.html">Cart <span id="cartCount" class="badge">0</span></a>
+  </nav>
+</header>
+
+<main class="page">
+  <div class="page-title"><div><p class="eyebrow">SECURE CHECKOUT</p><h1>Payment</h1></div></div>
+
+  <div class="checkout-layout">
+    <form class="payment-card" id="paymentForm" novalidate>
+      <h2>Billing details</h2>
+      <div class="form-row">
+        <label>Full Name<input id="name" type="text" autocomplete="name" required></label>
+        <label>Email<input id="email" type="email" autocomplete="email" required></label>
+      </div>
+      <label>Phone Number<input id="phone" type="tel" inputmode="numeric" placeholder="10-digit mobile number" required></label>
+      <label>Address<textarea id="address" rows="3" required></textarea></label>
+      <div class="form-row">
+        <label>City<input id="city" type="text" required></label>
+        <label>PIN Code<input id="pin" type="text" inputmode="numeric" maxlength="6" required></label>
+      </div>
+      <h2>Card details</h2>
+      <label>Card Number<input id="card" type="text" inputmode="numeric" maxlength="19" placeholder="1234 5678 9012 3456" required></label>
+      <div class="form-row">
+        <label>Expiry<input id="expiry" type="text" maxlength="5" placeholder="MM/YY" required></label>
+        <label>CVV<input id="cvv" type="password" inputmode="numeric" maxlength="3" placeholder="123" required></label>
+      </div>
+      <p class="form-error" id="formError"></p>
+      <button class="btn full" type="submit">Pay Securely</button>
+      <p class="secure-note">🔒 Demo checkout — no real payment is processed.</p>
+    </form>
+
+    <aside class="order-summary" id="paymentSummary"></aside>
+  </div>
+</main>
+
+<footer><p>© 2026 SoleStreet. Built with HTML, CSS & JavaScript.</p></footer>
+<script src="script.js"></script>
+<script>renderPaymentSummary(); setupPayment();</script>
+</body>
+</html>

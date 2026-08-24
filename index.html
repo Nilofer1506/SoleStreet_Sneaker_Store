@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoleStreet — Sneaker Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">SOUL<span>STREET</span></a>
+  <nav>
+    <a class="active" href="index.html">Home</a>
+    <a href="products.html">Sneakers</a>
+    <a href="cart.html">Cart <span id="cartCount" class="badge">0</span></a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">NEW SEASON / 2026</p>
+      <h1>STEP INTO<br><em>YOUR STYLE.</em></h1>
+      <p>Premium sneakers for everyday moves. Find your next pair and make every step count.</p>
+      <a class="btn" href="products.html">Shop Sneakers →</a>
+    </div>
+    <div class="hero-shoe">
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=90" alt="Red sneaker product photo">
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading">
+      <div><p class="eyebrow">TRENDING NOW</p><h2>Fresh on the street</h2></div>
+      <a class="text-link" href="products.html">View all →</a>
+    </div>
+    <div class="product-grid mini-grid" id="featuredProducts"></div>
+  </section>
+
+  <section class="feature-strip">
+    <div><strong>Free Shipping</strong><span>On orders over ₹2,999</span></div>
+    <div><strong>Easy Returns</strong><span>7-day hassle-free returns</span></div>
+    <div><strong>Secure Checkout</strong><span>Your payment is protected</span></div>
+  </section>
+</main>
+
+<footer><p>© 2026 SoleStreet. Built with HTML, CSS & JavaScript.</p></footer>
+<script src="script.js"></script>
+<script>
+  renderProducts("featuredProducts", products.slice(0, 3));
+</script>
+</body>
+</html>
